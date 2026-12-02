@@ -64,9 +64,9 @@
 
 ###
 
-<div align="center">
+<!-- <div align="center">
   <img src="https://count.getloli.com/@:neeranjan-bhardwaj?theme=capoo-2&padding=4&offset=-1&scale=0.7&align=top&pixelated=0&darkmode=auto"  />
-</div>
+</div> -->
 
 ###
 
@@ -77,7 +77,7 @@
 <div align="left">
   <a href="https://www.linkedin.com/in/neeranjan-bhardwaj/"> <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  /> </a>
   <a href="neeranjan5116@gmail.com"> <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  /> </a>
-</div>
+</div> 
 
 <!-- ###
 
